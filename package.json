@@ -1,0 +1,22 @@
+{
+  "name": "ai-report",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "crawler:hk:stocks": "pnpm --filter crawler run hk:stocks",
+    "crawler:hk:quotes": "pnpm --filter crawler run hk:quotes",
+    "crawler:hk:periods": "pnpm --filter crawler run hk:periods",
+    "crawler:hk:details": "pnpm --filter crawler run hk:details",
+    "crawler:hk:sync": "pnpm --filter crawler run hk:sync",
+    "crawler:typecheck": "pnpm --filter crawler run typecheck",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.28.2",
+  "workspaces": [
+    "packages/*"
+  ]
+}

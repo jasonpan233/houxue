@@ -1,0 +1,22 @@
+{
+  "name": "crawler",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "hk:stocks": "tsx src/cli.ts stocks",
+    "hk:quotes": "tsx src/cli.ts quotes",
+    "hk:periods": "tsx src/cli.ts periods",
+    "hk:details": "tsx src/cli.ts details",
+    "hk:sync": "tsx src/cli.ts sync",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "tsx": "^4.20.6",
+    "typescript": "^5"
+  }
+}

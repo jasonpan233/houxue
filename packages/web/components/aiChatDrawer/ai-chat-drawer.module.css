@@ -1,0 +1,25 @@
+@property --ai-chat-composer-border-angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+.composerGlow {
+  animation: aiChatComposerBorderSpin 3.6s linear infinite;
+}
+
+.composerGlow[data-disabled="true"] {
+  animation: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .composerGlow {
+    animation: none;
+  }
+}
+
+@keyframes aiChatComposerBorderSpin {
+  to {
+    --ai-chat-composer-border-angle: 360deg;
+  }
+}
